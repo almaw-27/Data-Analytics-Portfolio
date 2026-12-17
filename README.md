@@ -45,7 +45,7 @@ projects using SQL, Python, Excel, and Power BI.
 -   Sales data analysis
 -   customer data analysis 
 -   operations data analysis 
--   HR dashboard
+-   Dash board data analysis 
 
 ## Career Objective
 
