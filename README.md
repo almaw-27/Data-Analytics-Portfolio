@@ -36,15 +36,15 @@ projects using SQL, Python, Excel, and Power BI.
 -   Revenue analysis
 -   Product performance
 -   Regional sales analysis
--   Sales dashboard
+-   marketing and financial data analysis 
 
-### 3. HR Analytics
+### 3. power BI and Dash board Reporting 
 
 **Tools:** SQL, Excel, Power BI
 
--   Salary analysis
--   Department comparison
--   Workforce insights
+-   Sales data analysis
+-   customer data analysis 
+-   operations data analysis 
 -   HR dashboard
 
 ## Career Objective
